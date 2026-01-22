@@ -1,0 +1,19 @@
+.talk-main-container{
+    width: 100%;
+    height: 100%;
+    display: grid;
+    grid-template-columns: 350px 1fr;
+    grid-template-rows: 1fr;
+    grid-template-areas:
+    "list detail";
+}
+
+.talk-room-list{
+    grid-area: list;
+    background-color: #f9f9f9;
+}
+
+.talk-conversation{
+    grid-area: detail;
+    background-color: white;
+}

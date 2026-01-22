@@ -1,0 +1,148 @@
+.chat-room-list-container{
+    width: 100%;
+    height: 100%;
+    overflow-y: auto;
+}
+
+.chat-room-list-item{
+    width: 100%;
+    height: auto;
+    padding-left: 15px;
+    padding-right: 15px;
+}
+
+.chat-room-list-item .head{
+    width: 100%;
+    height: 60px;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    align-items: center;
+}
+
+.chat-room-list-item .room-img{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    flex-basis: 50px;
+    flex-grow: 0;
+}
+
+.chat-room-list-item .room-info{
+    width: 100%;
+    height: 100%;
+    min-width: 0;
+    padding-left: 10px;
+    flex-basis: auto;
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.chat-room-list-item .room-info .name{
+    font-size: 1.4em;
+    font-weight: bold;
+    /* 한줄 오버시 ... 처리 */
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.chat-room-list-item .room-info .info{
+    font-size: 0.9em;
+}
+
+.chat-room-list-item .room-icon{
+    display: flex;
+    flex-grow: 1;
+    padding: 5px;
+}
+
+.chat-room-list-item .room-icon .badge{
+    width: 2em;
+    height: 2em;
+    margin-left: 3px;
+    border-radius: 50%;
+    background-color: red;
+    font-size: 1.4rem;
+    font-weight: bold;
+    color: white;
+    display: inline-flex;
+    justify-content : center;
+    text-align: center;
+    align-items : center;
+}
+
+.chat-room-list-item .talk{
+    width: 100%;
+    height: auto;
+    display: flex;
+    padding-top: 8px;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    align-items: start;
+}
+
+.chat-room-list-item .talk .receive{
+    flex-basis: 35px;
+    flex-grow: 0;
+    transform: scaleX(-1);
+}
+
+.chat-room-list-item .talk img{
+    width: 25px;
+    height: 25px;
+}
+
+.chat-room-list-item .talk .message{
+    width: 100%;
+    height: 100%;
+    padding-left: 5px;
+    padding-right: 5px;
+    min-width: 0;
+    flex-basis: auto;
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.chat-room-list-item .talk .message .content{
+    font-size: 1em;
+    /* 한줄 오버시 ... 처리 */
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+.chat-room-list-item .talk .message.send .content{
+    text-align: right;
+}
+.chat-room-list-item .talk .message .date{
+    font-size: 0.8em;
+}
+.chat-room-list-item .talk .message.send .date{
+    text-align: right;
+}
+
+.chat-room-list-item .talk .sent{
+    flex-basis: 35px;
+    flex-grow: 0;
+}
+
+.chat-room-list-item .more{
+    width: 100%;
+    height: 17px;
+    border-radius: 3px;
+    color: white;
+    background-color: rgba(110, 110, 110, 0.5);
+}
+.chat-room-list-item .more:hover{
+    background-color: rgba(161, 58, 58, 0.5);
+}
+.chat-room-list-item .more:active{
+    background-color: rgba(74, 79, 92, 0.5);
+}
+.chat-room-list-item .more:focus {
+    outline: none;
+}

@@ -1,0 +1,21 @@
+.chat-container{
+    display: grid;
+    grid-template-columns: 350px 1fr;
+    grid-auto-rows: 50px 1fr;
+    grid-template-areas:
+    "hd hd"
+    "sd ct";
+}
+
+.chat-head{
+    grid-area: hd;
+    background-color: beige;
+}
+
+.chat-room-list{
+    grid-area: sd;
+}
+.chat-room-conversation{
+    grid-area: ct;
+    background-color: green;
+}

@@ -1,0 +1,175 @@
+.chat-container{
+    width: 100vw;
+    height: 100vh;
+
+    /* Flex Container */
+    display: flex;
+    /* 배치 방향 설정 row, row-reverse, column, column-reverse */
+    flex-direction: row;
+    /* 줄넘김 처리 nowrap, wrap, wrap-reverse */
+    flex-wrap: nowrap;
+    /* direction, wrap 을 동시에 설정 */
+    flex-flow: row nowrap;
+    /* 메인축 정렬 속성, flex-start, flex-end, conter, space-between, space-evenly */
+    justify-content: flex-start;
+    /* 수직축 정렬 속성, stretch, flex-start, flex-end, center, baseline*/
+    align-items: stretch;
+    /* flext-wrap:wrap 설정 상태에서 행이 2줄 이상되었을때 수직축 방향, stretch, flex-start, flex-end, center, space-between, space-around, flex-evenly */
+    align-content: stretch;
+
+    /* Flex-Item */
+    /* Flex 아이팀의 기본 크기, auto, content, 이외 수치 */
+    flex-basis: auto;
+    /* flex-basis 보다 커질 수 있는지 결정 0~ */
+    flex-grow: 1;
+    /* flex-basis 보다 작아질 수 잇는지 결정 1 작아짐, 0 고정*/
+    flex-shrink: 1;
+    /* align-items의 아이템 버전, align-items 상속 받음, 우선순위 align-self > align-items */
+    align-self: auto;
+
+    /* 기타, order 배치 순서, z-index Z축 정렬*/
+}
+.chat-room-list{
+    flex-basis: 400px;
+    flex-grow: 0;
+    flex-shrink: 0;
+    overflow-y: auto;
+    align-items: center;
+}
+.chat-room-conversation{
+    flex-basis: 300px;
+    flex-grow: 1;
+    flex-shrink: 0;
+    background-color: green;
+}
+
+.chat-room-list-item{
+    width: 100%;
+    height: auto;
+    padding-left: 15px;
+    padding-right: 15px;
+}
+
+.chat-room-list-item .head{
+    width: 100%;
+    height: 60px;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    align-items: center;
+}
+
+.chat-room-list-item .room-img{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    flex-basis: 50px;
+    flex-grow: 0;
+}
+
+.chat-room-list-item .room-info{
+    width: 100%;
+    height: 100%;
+    min-width: 0;
+    padding-left: 10px;
+    flex-basis: auto;
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.chat-room-list-item .room-info .name{
+    font-size: 1.4em;
+    font-weight: bold;
+    /* 한줄 오버시 ... 처리 */
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.chat-room-list-item .room-info .info{
+    font-size: 0.9em;
+}
+
+.chat-room-list-item .room-icon{
+    display: flex;
+    flex-grow: 1;
+    padding: 5px;
+}
+
+.chat-room-list-item .room-icon .badge{
+    width: 2em;
+    height: 2em;
+    margin-left: 3px;
+    border-radius: 50%;
+    background-color: red;
+    font-size: 1.4rem;
+    font-weight: bold;
+    color: white;
+    display: inline-flex;
+    justify-content : center;
+    text-align: center;
+    align-items : center;
+}
+
+.chat-room-list-item .talk{
+    width: 100%;
+    height: auto;
+    display: flex;
+    padding-top: 8px;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    align-items: center;
+}
+
+.chat-room-list-item .talk .receive{
+    flex-basis: 35px;
+    flex-grow: 0;
+    display: flex;
+    justify-content: center;
+}
+
+.chat-room-list-item .talk img{
+    width: 25px;
+    height: 25px;
+}
+
+.chat-room-list-item .talk .message{
+    width: 100%;
+    height: 100%;
+    padding-left: 5px;
+    padding-right: 5px;
+    min-width: 0;
+    flex-basis: auto;
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.chat-room-list-item .talk .message .content{
+    font-size: 1em;
+    /* 한줄 오버시 ... 처리 */
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+.chat-room-list-item .talk .message.send .content{
+    text-align: right;
+}
+
+.chat-room-list-item .talk .message .date{
+    font-size: 0.7em;
+}
+.chat-room-list-item .talk .message.send .date{
+    text-align: right;
+}
+
+
+.chat-room-list-item .talk .sent{
+    flex-basis: 35px;
+    flex-grow: 0;
+    display: flex;
+    justify-content: center;
+}
